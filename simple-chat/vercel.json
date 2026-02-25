@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "swedhanush-chat",
+  "cleanUrls": true,
+  "framework": null,
+  "routes": [
+    { "handle": "filesystem" },
+    { "src": "/(.*)", "dest": "/index.html" }
+  ]
+}
